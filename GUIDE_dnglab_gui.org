@@ -23,7 +23,7 @@ We can consider this project a practice problem, the need to practice lecture ma
 ** Packages and project
 If you want to run the .jar archive, consider a couple of things before the first run:
 1. *Packages you need to install*: dnglab, cargo, rust
-   2. *How to run the -jar* (check how to run a .jar)
+2. *How to run the -jar* (check how to run a .jar)
 
 *Packages you need to install*: you can install them manually from the package manager(dnglab) or run the provided script -> install.sh
 *Remove*: you can remove the package(dnglab) or the git cloned dir from install.sh, manually or run the provided script -> remove.sh
