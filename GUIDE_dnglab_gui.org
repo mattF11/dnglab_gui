@@ -14,7 +14,7 @@
 
 * Motivation
 The main problem with bash scripts is a consistent lack of gui, not tui, dnglab_gui is a simple gui for dnglab.
-We can consider this project a practice problem, the need to lecture materials and a variation of a course project.
+We can consider this project a practice problem, the need to practice lecture materials and a variation of a course project.
 
 #+begin_quote
 *DISCLAIMER*: /This java swing gui is quite "minimal"/simple, made by a student, it only supports the three options i need, you're free to add them in your own fork/
