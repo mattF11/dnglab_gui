@@ -1,0 +1,43 @@
+#+TITLE: dnglab_gui
+#+AUTHOR: mattF11 
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \usepackage{amsmath}
+#+LATEX_HEADER: \usepackage[a4paper, margin=0.80in ]{geometry}
+#+LATEX_HEADER: \setcounter{tocdepth}{-1}
+#+LATEX_HEADER: \usepackage{xcolor}
+#+LATEX_HEADER: \usepackage{fancyvrb}
+#+LATEX_HEADER: \usepackage{graphicx}
+#+LATEX_HEADER: \usepackage{listings}
+#+LATEX_HEADER: \lstset{breaklines=false}
+#+LATEX_HEADER: \pagenumbering{roman}
+#+STARTUP: inlineimages
+
+* Motivation
+The main problem with bash scripts is a consistent lack of gui, not tui, dnglab_gui is a simple gui for dnglab.
+We can consider this project a practice problem, the need to lecture materials and a variation of a course project.
+
+#+begin_quote
+*DISCLAIMER*: /This java swing gui is quite "minimal"/simple, made by a student, it only supports the three options i need, you're free to add them in your own fork/
+#+end_quote
+
+** Packages and project
+If you want to run the .jar archive, consider a couple of things before the first run:
+1. *Packages you need to install*: dnglab, cargo, rust
+   2. *How to run the -jar* (check how to run a .jar)
+
+*Packages you need to install*: you can install them manually from the package manager(dnglab) or run the provided script -> install.sh
+*Remove*: you can remove the package(dnglab) or the git cloned dir from install.sh, manually or run the provided script -> remove.sh
+
+** How to convert images
+Follow these steps:
+1. Run the .jar .
+2. Press /"File"/, search and then select a single file or folder(it must be or contain files in the supported formats).
+3. Select the parameters you want:
+   - *Image quality*
+   - *Image preview*
+   - *Image thumbnail*
+   - *Embed the original raw into dng*
+4. Press /"Conversion"/ and then press /"Start"/ (bindings are also available, alt+c, alt+s, alt+q to quit, they are all dependant on the menu shortcut before, like alt+w fore /"File"/)
+5. Wait until the program has finished and then close it.
+
+*DISCLAMER*: the file conversion picks the /nproc/ value of your cpu and waits for all the files to be completed before starting with another group of file: 100 files and nproc 16 -> converts 16 of 100, wait the 16th -> next 16 until 100.
